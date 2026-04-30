@@ -88,6 +88,8 @@ A curated list of the best English-language Telegram channels, groups, and bots.
 | Music Downloader | Multi-platform | [Launch](https://t.me/scdlbot) | [Details](bots/music-downloader.md) |
 | Spotify Downloader | Spotify tracks | [Launch](https://t.me/Spotify_downloa_bot) | [Details](bots/spotify-downloader.md) |
 | Spotify Music Bot | Spotify downloads | [Launch](https://t.me/spotifymusicbot) | [Details](bots/spotify-music-bot.md) |
+| **Video Downloaders** | | | |
+| Cyber Collector | Download TikTok, Instagram, YouTube, X/Twitter, Facebook videos — free, no watermark, no signup | [Launch](https://t.me/cybercollectorbot) | [Details](bots/cyber-collector.md) |
 | **Tools** | | | |
 | File Converter Bot | Convert files | [Launch](https://t.me/newfileconverterbot) | [Details](bots/file-converter-bot.md) |
 | **AI** | | | |
