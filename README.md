@@ -96,6 +96,8 @@ A curated list of the best English-language Telegram channels, groups, and bots.
 | Gamee Bot | Play games | [Launch](https://t.me/gamee) | [Details](bots/gamee-bot.md) |
 | Movie Bot | Movie info | [Launch](https://t.me/moviebot) | [Details](bots/movie-bot.md) |
 | Quiz Bot | Trivia quizzes | [Launch](https://t.me/quizbot) | [Details](bots/quiz-bot.md) |
+| **Health & Fitness** | | | |
+| Weight Goal Bot | Weekly group weight goals | [Launch](https://t.me/my_weight_goal_bot) | [Details](bots/weight-goal-bot.md) |
 
 ## Contributing
 
