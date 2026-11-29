@@ -12,6 +12,7 @@ A curated list of the best English-language Telegram channels, groups, and bots.
 | Artificial Intelligence | AI news and updates | [Join](https://t.me/Artificial_intelligence_in) | [Details](channels/artificial-intelligence.md) |
 | Deep Learning AI | Deep learning and AI research | [Join](https://t.me/DeepLearning_ai) | [Details](channels/deep-learning-ai.md) |
 | AI Post | Artificial intelligence news | [Join](https://t.me/aipost) | [Details](channels/ai-post.md) |
+| AI Frame | Applied AI teardowns: one tool tested on a real task per post, with the prompt and the failure mode | [Join](https://t.me/TheAIFrame) | [Details](https://telegra.ph/AI-Frame--teardowns-of-AI-tools-tested-on-real-work-11-29) |
 | **Crypto & Finance** | | | |
 | Bitcoin | Bitcoin and cryptocurrency news | [Join](https://t.me/bitcoin) | [Details](channels/bitcoin.md) |
 | Crypto | Cryptocurrency news and updates | [Join](https://t.me/crypto) | [Details](channels/crypto.md) |
