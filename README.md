@@ -96,6 +96,7 @@ A curated list of the best English-language Telegram channels, groups, and bots.
 | Gamee Bot | Play games | [Launch](https://t.me/gamee) | [Details](bots/gamee-bot.md) |
 | Movie Bot | Movie info | [Launch](https://t.me/moviebot) | [Details](bots/movie-bot.md) |
 | Quiz Bot | Trivia quizzes | [Launch](https://t.me/quizbot) | [Details](bots/quiz-bot.md) |
+| IMBA Wallet Bot | Multi-chain crypto wallet, virtual Visa/MC cards (Apple Pay/Google Pay), 150+ country eSIMs & 20,000+ gift cards | [Launch](https://t.me/imbawallet_bot) | [Details](bots/imba-wallet-bot.md) |
 
 ## Contributing
 
