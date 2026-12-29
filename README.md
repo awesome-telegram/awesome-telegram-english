@@ -96,6 +96,7 @@ A curated list of the best English-language Telegram channels, groups, and bots.
 | Gamee Bot | Play games | [Launch](https://t.me/gamee) | [Details](bots/gamee-bot.md) |
 | Movie Bot | Movie info | [Launch](https://t.me/moviebot) | [Details](bots/movie-bot.md) |
 | Quiz Bot | Trivia quizzes | [Launch](https://t.me/quizbot) | [Details](bots/quiz-bot.md) |
+| Miaosou Search | Chinese-language search for public Telegram groups, channels, videos and resources. Indexed about 3,200万+ public posts, 1,100万+ videos, 13.5万+ channels and groups, and 6.1万+ 18+ channels/groups. | [Launch](https://t.me/miao6bot?start=seo) | [Details](bots/miaosou-search.md) |
 
 ## Contributing
 
